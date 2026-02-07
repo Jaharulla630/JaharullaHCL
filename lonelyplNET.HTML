@@ -1,0 +1,54 @@
+export default function App() { return ( <div className="min-h-screen bg-gray-50 font-sans"> {/* Navbar */} <header className="flex justify-between items-center px-10 py-4 bg-white shadow"> <h1 className="text-2xl font-bold text-blue-600">TravelExplorer</h1> <nav className="space-x-6 text-blue-600"> <a href="#">Destinations</a> <a href="#">Experiences</a> <a href="#">Guides</a> <a href="#">Blog</a> <a href="#">Contact</a> </nav> </header>
+
+{/* Hero */}
+  <section className="h-[70vh] flex flex-col justify-center items-center bg-gradient-to-r from-blue-500 to-sky-400 text-white">
+    <h2 className="text-5xl font-bold mb-4">Discover Amazing Places</h2>
+    <p className="text-lg mb-6">Plan trips, read guides and explore the world</p>
+    <div className="flex space-x-3">
+      <input placeholder="Search destinations" className="px-4 py-2 rounded text-black" />
+      <button className="bg-white text-blue-600 px-6 py-2 rounded-lg font-semibold">Search</button>
+    </div>
+  </section>
+
+  {/* Featured */}
+  <section className="px-10 py-12">
+    <h3 className="text-3xl font-bold text-center mb-8">Top Destinations</h3>
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {['Paris', 'Tokyo', 'New York', 'Rome', 'Dubai', 'Sydney'].map(city => (
+        <div key={city} className="bg-white rounded-xl shadow p-4 text-center">
+          <div className="h-40 bg-gray-300 rounded mb-4"></div>
+          <h4 className="font-semibold text-lg">{city}</h4>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Experiences */}
+  <section className="bg-white px-10 py-12">
+    <h3 className="text-3xl font-bold text-center mb-8">Popular Experiences</h3>
+    <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-center">
+      <div className="p-6 shadow rounded">🏖 Beaches</div>
+      <div className="p-6 shadow rounded">🏔 Mountains</div>
+      <div className="p-6 shadow rounded">🏙 City Tours</div>
+      <div className="p-6 shadow rounded">🎒 Backpacking</div>
+    </div>
+  </section>
+
+  {/* Articles */}
+  <section className="px-10 py-12">
+    <h3 className="text-3xl font-bold text-center mb-8">Latest Articles</h3>
+    <div className="max-w-4xl mx-auto space-y-4">
+      <div className="p-4 bg-white shadow rounded">10 Best Beaches in Asia</div>
+      <div className="p-4 bg-white shadow rounded">Budget Travel Tips for Europe</div>
+      <div className="p-4 bg-white shadow rounded">Top Cultural Festivals in 2026</div>
+    </div>
+  </section>
+
+  {/* Footer */}
+  <footer className="bg-blue-800 text-white text-center py-6">
+    <p>© 2026 TravelExplorer</p>
+    <p className="text-sm">Explore • Dream • Discover</p>
+  </footer>
+</div>
+
+); }
